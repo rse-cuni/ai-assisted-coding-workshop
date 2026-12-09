@@ -1,0 +1,8 @@
+/* "Prompt" boxes: what participants type to the agent */
+.md-typeset blockquote {
+  border-left: 0.2rem solid var(--md-accent-fg-color);
+  background: var(--md-code-bg-color);
+  color: var(--md-typeset-color);
+  padding: 0.4rem 0.8rem;
+  font-style: italic;
+}

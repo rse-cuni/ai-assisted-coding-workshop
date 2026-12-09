@@ -1,0 +1,59 @@
+site_name: AI-assisted coding — hands-on
+site_description: Follow-along material for the AI-assisted coding workshop (RSE team, Charles University)
+site_url: https://rse-cuni.github.io/ai-assisted-coding-workshop/
+repo_url: https://github.com/rse-cuni/training-materials
+repo_name: rse-cuni/training-materials
+edit_uri: ""
+
+theme:
+  name: material
+  language: en
+  features:
+    - content.code.copy
+    - content.tabs.link
+    - navigation.footer
+    - navigation.sections
+    - navigation.top
+    - toc.follow
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      accent: blue
+      toggle: {icon: material/brightness-7, name: Dark mode}
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      accent: blue
+      toggle: {icon: material/brightness-4, name: Light mode}
+  icon:
+    repo: fontawesome/brands/github
+
+extra_css:
+  - stylesheets/extra.css
+
+nav:
+  - Before you start: index.md
+  - Hands-on:
+      - 1 · Try opencode: hands-on/01-try-opencode.md
+      - 2 · Explore the problem: hands-on/02-explore-the-problem.md
+      - 3 · Verifiable goals: hands-on/03-verifiable-goals.md
+  - Cheat sheet: cheatsheet.md
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.inlinehilite
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.keys
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.tasklist:
+      custom_checkbox: true
