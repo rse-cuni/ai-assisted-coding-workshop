@@ -31,6 +31,5 @@ Then open http://127.0.0.1:8000.
 
 Open points (`grep -rn "TODO" docs mkdocs.yml`):
 
-- [ ] `AI-Assisted-Coding-Workshop/` pushed to `rse-cuni/training-materials`
 - [ ] Whether `uv` is installed in the environment (Hands-on 3)
 - [ ] How participants log in to GitHub to push (Hands-on 2, Part 6)
