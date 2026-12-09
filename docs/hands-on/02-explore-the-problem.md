@@ -128,18 +128,41 @@ build in small steps, test each step yourself, and save each working step with g
         An API key is a password that someone pays for. On GitHub the **whole history**
         is public: a file you delete later still stays in old commits.
 
-    Create an empty repository on [github.com/new](https://github.com/new). Don't
-    add a README or a license, so it stays empty. Then:
+    **Log in to GitHub** from the terminal. You do this only once:
 
     ```bash
-    git remote add origin https://github.com/YOUR-NAME/my-project.git
-    git branch -M main
-    git push -u origin main
+    gh auth login
     ```
 
-    <!-- TODO: say how participants log in to GitHub from the environment (gh auth login? token?). -->
+    Answer the questions like this:
 
-    Open the repository in your browser: your code and its history are there.
+    - Where do you use GitHub? **GitHub.com**
+    - Preferred protocol for Git operations? **HTTPS**
+    - Authenticate Git with your GitHub credentials? **Yes**
+    - How would you like to authenticate? **Login with a web browser**
+
+    `gh` prints a one-time code. Open
+    [github.com/login/device](https://github.com/login/device) in your browser, sign
+    in, and enter the code. The terminal then says `Logged in as ...`.
+
+    **Create the repository and push** in one step. Run this in your project folder:
+
+    ```bash
+    cd ~/exercise_two
+    gh repo create my-project --public --source=. --push
+    ```
+
+    This creates `my-project` on your GitHub account, connects it to your folder and
+    uploads your commits. Open the address it prints: your code and its history are there.
+
+    Next time, after a new commit, `git push` is enough.
+
+    !!! tip "Log out after the workshop"
+        Your GitHub login stays saved in your home folder. When you no longer need it here:
+
+        ```bash
+        gh auth logout
+        ```
 
 ## What you have now
 
@@ -165,6 +188,10 @@ build in small steps, test each step yourself, and save each working step with g
     git restore .
     ```
 
-??? warning "`git push` asks for a password"
-    GitHub does not accept your account password here. Use a personal access token, or
-    log in with `gh auth login` if the GitHub CLI is installed.
+??? warning "`git push` asks for a username and password"
+    Git doesn't know your GitHub login yet. Run `gh auth login` again and answer **Yes**
+    to "Authenticate Git with your GitHub credentials?".
+
+??? warning "`gh repo create` says the name already exists"
+    You already have a repository with that name on GitHub. Pick another name, for
+    example `gh repo create my-project-2 --public --source=. --push`.

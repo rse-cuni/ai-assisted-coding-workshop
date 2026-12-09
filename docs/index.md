@@ -14,6 +14,17 @@ git clone https://github.com/rse-cuni/training-materials.git
 
 The files for this workshop are in `~/training-materials/AI-Assisted-Coding-Workshop/`.
 
+## Tell git who you are
+
+Every saved checkpoint (a *commit*) records who made it. Set your name and email once:
+
+```bash
+git config --global user.name "Your Name"
+git config --global user.email "you@example.com"
+```
+
+Use the email of your GitHub account if you have one.
+
 ## One folder for each exercise
 
 Each exercise has its own **project folder**. Creating it is the **first step of every
