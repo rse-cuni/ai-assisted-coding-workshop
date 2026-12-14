@@ -13,27 +13,37 @@
 | `/new` | Start a new, clean session |
 | `/sessions` | Go back to an earlier session |
 | `/compact` | Summarise and shorten a long conversation (details can get lost) |
-| `/goal` | Give the agent a goal to keep working towards over many rounds |
+| `/goal` | Give the agent a goal to keep working towards over many rounds (newer opencode versions; not on the cluster yet) |
 | `/undo` | Take back the agent's last change (the folder must be a git repository) |
 
-## Git
+## Git: ask the agent
 
-| Command | What it does |
+You ask in plain words, the agent runs the git command.
+
+| Ask the agent | It runs |
 |---|---|
-| `git init` | Turn the current folder into a repository |
-| `git status` | What has changed since the last commit |
-| `git diff` | Exactly what has changed, line by line |
-| `git add .` then `git commit -m "..."` | Save a checkpoint |
-| `git restore .` | Throw away all changes since the last commit |
-| `git log --oneline` | List of checkpoints |
-| `git push` / `git pull` | Upload to / download from GitHub |
-| `git clone URL` | Download a whole repository the first time |
+| *Clone this repository into ~/name* | `git clone URL` |
+| *Clone only the latest version of folder X* | `git clone --depth 1 --sparse`, `git sparse-checkout set X` |
+| *Make this folder a git repository* | `git init -b main` |
+| *What changed since the last commit?* | `git status`, `git diff` |
+| *Commit it with a short message* | `git add`, `git commit` |
+| *Show me the list of commits* | `git log --oneline` |
+| *Throw away all changes since the last commit* | `git restore .` |
+| *Let me look at the project as it was at commit ...* | `git switch --detach id` |
+| *Go back to the latest version on main* | `git switch main` |
+| *Revert the commit that ...* | `git revert` (safe after a push) |
+| *Create a branch called ...* | `git switch -c name` |
+| *Merge the branch ... into main* | `git switch main`, `git merge name` |
+| *Push it to GitHub* | `git push` |
+
+Stop the agent with ++esc++ if it wants `git reset --hard` or `git push --force`: these
+rewrite history.
 
 Put secrets in `.env` and list `.env` in `.gitignore`. **Never commit an API key.**
 
 ## Prompts that help
 
-> Don't write any code yet. First ask me questions about everything that is unclear.
+> Ask me questions about everything that is unclear.
 
 > What is the simplest version that would still be useful to me?
 

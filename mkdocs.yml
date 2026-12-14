@@ -36,8 +36,8 @@ nav:
   - Before you start: index.md
   - Hands-on:
       - 1 · Try opencode: hands-on/01-try-opencode.md
-      - 2 · Explore the problem: hands-on/02-explore-the-problem.md
-      - 3 · Verifiable goals: hands-on/03-verifiable-goals.md
+      - 2 · Verifiable goals: hands-on/02-verifiable-goals.md
+      - 3 · The real workflow: hands-on/03-real-workflow.md
   - Cheat sheet: cheatsheet.md
 
 markdown_extensions:

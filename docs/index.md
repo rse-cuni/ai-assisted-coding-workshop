@@ -3,45 +3,25 @@
 The instructor shows you how to log in to the workshop environment. The models run
 through the university AI sandbox (e-INFRA / CUNI).
 
-## Get the materials
+## You ask, the agent runs the commands
 
-Open a terminal and clone the training materials:
+In this workshop you don't type commands in a terminal. You tell the agent what you
+want, for example *"clone this repository"* or *"make a commit"*, and it runs the
+commands for you.
 
-```bash
-cd ~
-git clone https://github.com/rse-cuni/training-materials.git
-```
-
-The files for this workshop are in `~/training-materials/AI-Assisted-Coding-Workshop/`.
-
-## Tell git who you are
-
-Every saved checkpoint (a *commit*) records who made it. Set your name and email once:
-
-```bash
-git config --global user.name "Your Name"
-git config --global user.email "you@example.com"
-```
-
-Use the email of your GitHub account if you have one.
+The only thing you do by hand is create the project folder.
 
 ## One folder for each exercise
 
 Each exercise has its own **project folder**. Creating it is the **first step of every
-exercise**, so don't do it now. You create the folder, and if the exercise needs
-materials, you copy them in. It looks like this:
+exercise**, so don't do it now. Each exercise page tells you the folder name.
 
-```bash
-mkdir ~/exercise_one
-cp ~/training-materials/AI-Assisted-Coding-Workshop/firstSteps/* ~/exercise_one/
-```
+To create a folder:
 
-Each exercise page gives you the exact commands.
-
-!!! question "Why copy instead of working in the cloned folder?"
-    The agent reads everything in the folder it runs in. In a small folder with only the
-    exercise files, it sees just the task, like in a real project. The original also
-    stays clean, so you can copy it again if something goes wrong.
+1. In the **file browser** on the left, go to your home folder (the folder icon at
+   the top of the path).
+2. Click the **New Folder** button (a folder with a `+`).
+3. Type the name, for example `exercise_one`, and press ++enter++.
 
 ## Open opencode in a project folder { #open-opencode }
 
