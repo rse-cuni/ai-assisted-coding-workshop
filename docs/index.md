@@ -5,7 +5,7 @@
     account, your API key, and a test login to the server.
 
 !!! tip "Slides"
-    The lecture slides, including the parts we did not get to:
+    The lecture slides:
     [open the slides (PDF)](assets/ai-assisted-coding-slides.pdf) ·
     [download](assets/ai-assisted-coding-slides.pdf){ download }
 
