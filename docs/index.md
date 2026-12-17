@@ -1,5 +1,10 @@
 # Before you start
 
+!!! tip "Slides"
+    The lecture slides, including the parts we did not get to:
+    [open the slides (PDF)](assets/ai-assisted-coding-slides.pdf) ·
+    [download](assets/ai-assisted-coding-slides.pdf){ download }
+
 The instructor shows you how to log in to the workshop environment. The models run
 through the university AI sandbox (e-INFRA / CUNI).
 
