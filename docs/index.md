@@ -1,12 +1,17 @@
 # Before you start
 
+!!! info "Before the workshop"
+    Please complete the [setup before the workshop](before-the-workshop.md): a GitHub
+    account, your API key, and a test login to the server.
+
 !!! tip "Slides"
     The lecture slides, including the parts we did not get to:
     [open the slides (PDF)](assets/ai-assisted-coding-slides.pdf) ·
     [download](assets/ai-assisted-coding-slides.pdf){ download }
 
-The instructor shows you how to log in to the workshop environment. The models run
-through the university AI sandbox (e-INFRA / CUNI).
+You log in to the workshop environment as in the
+[setup before the workshop](before-the-workshop.md#3-log-in-to-the-server). The models
+run through the university AI sandbox (e-INFRA / CUNI).
 
 ## You ask, the agent runs the commands
 
@@ -70,7 +75,7 @@ We will not do this today. It is here for after the workshop.
         These free models run outside the university. Don't give them sensitive,
         personal or unpublished data.
 
-    The API key you got at the workshop also works in opencode on your own computer.
+    The API key you got [before the workshop](before-the-workshop.md#2-get-your-api-key) also works in opencode on your own computer.
     Treat it like a password: don't share it.
 
     **1. Install opencode**

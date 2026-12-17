@@ -34,6 +34,7 @@ extra_css:
 
 nav:
   - Before you start: index.md
+  - Before the workshop: before-the-workshop.md
   - Hands-on:
       - 1 · Try opencode: hands-on/01-try-opencode.md
       - 2 · Verifiable goals: hands-on/02-verifiable-goals.md
